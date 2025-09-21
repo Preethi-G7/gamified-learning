@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Learn with Fun!</title>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Baloo 2', cursive;
+      background: linear-gradient(to bottom, #a8edea, #fed6e3);
+      margin: 0;
+      text-align: center;
+    }
+
+    h1 {
+      margin-top: 30px;
+      font-size: 2.5em;
+      color: #333;
+    }
+
+    h2 {
+      font-size: 2em;
+      color: #2e7d32;
+      margin-bottom: 10px;
+    }
+
+    p.tagline {
+      font-size: 1.2em;
+      color: #555;
+      margin-top: 5px;
+    }
+
+    .choice-container {
+      display: flex;
+      justify-content: center;
+      margin-top: 50px;
+      gap: 60px;
+      position: relative;
+    }
+
+    .choice-card {
+      background: #fff;
+      padding: 20px;
+      border-radius: 20px;
+      width: 200px;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+      cursor: pointer;
+      transition: transform 0.3s;
+      position: relative;
+    }
+
+    .choice-card:hover {
+      transform: translateY(-10px);
+    }
+
+    .choice-card img.topic {
+      width: 150px;
+      height: 150px;
+      z-index: 2;
+    }
+
+    .character {
+      position: absolute;
+      width: 120px;
+      bottom: 0;
+      z-index: 1;
+    }
+
+    #girl {
+      left: -60px;
+      bottom: -10px;
+    }
+
+    #boy {
+      right: -60px;
+      bottom: -10px;
+    }
+
+    .choice-card h2 {
+      margin-top: 10px;
+      color: #555;
+    }
+
+    @media (max-width: 700px) {
+      .choice-container {
+        flex-direction: column;
+        gap: 40px;
+      }
+      #girl, #boy {
+        position: static;
+        margin: -20px auto 0 auto;
+      }
+    }
+  </style>
+</head>
+<body>
+  <h1>Welcome to Learn with Fun!</h1>
+  <p class="tagline">Explore the world of Plants and Animals. Click on a character to start your adventure!</p>
+  <div class="choice-container">
+    <div class="choice-card" onclick="location.href='plant.html'">
+      <img src="C:\Users\preet\Downloads\plant-in-a-pot-in-cartoon-free-vector-removebg-preview.png" alt="Plant Topic" class="topic">
+      <h2>Plant</h2>
+      <img src="C:\Users\preet\Downloads\cute-little-girl-holding-big-pencil-vector-removebg-preview.png" alt="Girl Character" class="character" id="girl">
+    </div>
+    <div class="choice-card" onclick="location.href='animal.html'">
+      <img src="C:\Users\preet\Downloads\boy-body-anatomy-drawing-cute-cartoon-illustration-vector-removebg-preview.png" alt="Animal Topic" class="topic">
+      <h2>Animal</h2>
+      <img src="C:\Users\preet\Downloads\0a759f8138be06b43a447b00c8a6e392-removebg-preview.png" alt="Boy Character" class="character" id="boy">
+    </div>
+  </div>
+</body>
+</html>

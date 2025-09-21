@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Plant Topics</title>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Baloo 2', cursive;
+      background: linear-gradient(to bottom, #d0f0c0, #f0fff0);
+      margin: 0;
+      text-align: center;
+      position: relative;
+    }
+
+    h1 {
+      margin-top: 30px;
+      font-size: 2.5em;
+      color: #2e7d32;
+    }
+
+    /* Speech bubble */
+    .speech-bubble {
+      display: inline-block;
+      background: #fff;
+      border-radius: 20px;
+      padding: 15px 20px;
+      position: absolute;
+      left: 200px;
+      top: 50px;
+      width: 250px;
+      font-size: 1.1em;
+      color: #333;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    }
+
+    .speech-bubble::after {
+      content: '';
+      position: absolute;
+      bottom: -20px;
+      left: 40px;
+      border-width: 20px 15px 0;
+      border-style: solid;
+      border-color: #fff transparent transparent transparent;
+    }
+
+    .topic-container {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 40px;
+      margin-top: 180px;
+      margin-bottom: 50px;
+    }
+
+    .topic-card {
+      background: #fff;
+      padding: 20px;
+      border-radius: 20px;
+      width: 220px;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+      cursor: pointer;
+      transition: transform 0.3s;
+      position: relative;
+    }
+
+    .topic-card:hover {
+      transform: translateY(-10px);
+    }
+
+    .topic-card img {
+      width: 150px;
+      height: 150px;
+    }
+
+    .topic-card h3 {
+      margin-top: 10px;
+      color: #2e7d32;
+    }
+
+    .back-button {
+      margin-bottom: 20px;
+      padding: 10px 20px;
+      background-color: #2e7d32;
+      color: #fff;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      font-size: 1em;
+      transition: background 0.3s;
+    }
+
+    .back-button:hover {
+      background-color: #1b4d22;
+    }
+
+    /* Girl character */
+    .girl-character {
+      position: absolute;
+      width: 120px;
+      left: 50px;
+      top: 50px;
+    }
+
+    @media (max-width: 800px) {
+      .speech-bubble, .girl-character {
+        position: static;
+        margin: 20px auto;
+      }
+      .topic-container {
+        margin-top: 20px;
+        gap: 30px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <h1>Plant Topics</h1>
+
+  <!-- Girl character -->
+  <img src="C:\Users\preet\Downloads\cute-cartoon-little-girl-thinking-vector-removebg-preview.png" alt="Girl Character" class="girl-character">
+
+  <!-- Speech bubble -->
+  <div class="speech-bubble">Choose a topic to start your adventure!</div>
+
+  <!-- Topic cards -->
+  <div class="topic-container">
+    <div class="topic-card" onclick="location.href='photosynthesis.html'">
+      <img src="C:\Users\preet\Downloads\diagram-showing-process-of-photosynthesis-in-plant-free-vector.jpg" alt="Photosynthesis">
+      <h3>Photosynthesis</h3>
+    </div>
+    <div class="topic-card" onclick="alert('Coming Soon!')">
+      <img src="C:\Users\preet\Downloads\potted-plants-collection-cartoon-design-succulents-and-home-plants-set-of-house-indoor-plant-in-flat-style-vector.jpg" alt="Types of Plants">
+      <h3>Types of Plants</h3>
+    </div>
+    <div class="topic-card" onclick="alert('Coming Soon!')">
+      <img src="C:\Users\preet\Downloads\stages-germination-from-seed-sprout-illustration-process-planting_335044-205.jpg" alt="Seeds & Germination">
+      <h3>Seeds & Germination</h3>
+    </div>
+  </div>
+
+  <button class="back-button" onclick="location.href='index.html'">Back to Home</button>
+</body>
+</html>
